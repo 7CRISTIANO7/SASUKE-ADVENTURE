@@ -1,0 +1,42 @@
+{
+  "frames": {
+    "idle 1.png": {
+      "frame": {"x": 0, "y": 0, "w": 171, "h": 236},
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 171, "h": 236},
+      "sourceSize": {"w": 171, "h": 236}
+    },
+    "idle 2.png": {
+      "frame": {"x": 171, "y": 0, "w": 171, "h": 236},
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 171, "h": 236},
+      "sourceSize": {"w": 171, "h": 236}
+    },
+    "idle 3.png": {
+      "frame": {"x": 342, "y": 0, "w": 171, "h": 236},
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 171, "h": 236},
+      "sourceSize": {"w": 171, "h": 236}
+    },
+    "idle 4.png": {
+      "frame": {"x": 513, "y": 0, "w": 172, "h": 236},
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 172, "h": 236},
+      "sourceSize": {"w": 172, "h": 236}
+    }
+  },
+
+  "meta": {
+    "app": "https://imagemagick.org",
+    "version": "1.0",
+    "image": "output-onlinepngtools.png",
+    "format": "RGBA",
+    "size": {"w": 685, "h": 236},
+    "scale": "1",
+    "smartupdate": "e7c41b43e8a92b187ffbc40c72d27b29"
+  }
+}
